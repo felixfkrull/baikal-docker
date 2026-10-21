@@ -1,6 +1,6 @@
-FROM alpine:3.21
+FROM alpine:3.24
 
-ENV VERSION 0.10.1
+ENV VERSION 0.13.0
 
 RUN apk update && apk add nginx
 RUN mkdir -p /run/nginx
@@ -12,19 +12,19 @@ RUN chown -R nobody:nobody /var/www/baikal/Specific
 RUN chown -R nobody:nobody /var/www/baikal/config
 
 RUN apk add \
-    php82 \
-    php82-fpm \
-    php82-session \
-    php82-openssl \
-    php82-pdo \
-    php82-pdo_sqlite \
-    php82-mysqli \
-    php82-pdo_mysql \
-    php82-ctype \
-    php82-dom \
-    php82-mbstring \
-    php82-xmlwriter \
-    php82-xmlreader
+    php85 \
+    php85-fpm \
+    php85-session \
+    php85-openssl \
+    php85-pdo \
+    php85-pdo_sqlite \
+    php85-mysqli \
+    php85-pdo_mysql \
+    php85-ctype \
+    php85-dom \
+    php85-mbstring \
+    php85-xmlwriter \
+    php85-xmlreader
 
 EXPOSE 80
 
