@@ -1,6 +1,6 @@
 FROM alpine:3.24
 
-ENV VERSION 0.13.0
+ENV VERSION 0.13.1
 
 RUN apk update && apk add nginx
 RUN mkdir -p /run/nginx
